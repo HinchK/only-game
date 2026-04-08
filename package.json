@@ -41,7 +41,7 @@
     "@logtape/logtape": "^1.2.2",
     "@sentry/nextjs": "^10.28.0",
     "@t3-oss/env-nextjs": "^0.13.8",
-    "drizzle-orm": "^0.44.7",
+    "drizzle-orm": "^0.45.2",
     "next": "^16.0.10",
     "next-intl": "^4.5.8",
     "pg": "^8.16.3",
